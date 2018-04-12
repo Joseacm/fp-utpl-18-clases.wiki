@@ -1,4 +1,4 @@
-# Que es un paradigma de programacion
+# ¿Qué es un paradigma de programación?
 * Propuesta tecnológica adoptada por una comunidad de programadores incuestionable en cuanto a que unívocamente trata de resolver uno o varios problemas claramente delimitados. Paradigma de programación es una propuesta tecnológica que es adoptada por una Comunidad de Programadores cuyo núcleo central es incuestionable en cuanto a que unívocamente trata de resolver uno o varios problemas claramente delimitados.
 ##  **Paradigma de la programación estructurada o imperativa**
 * Es el paradigma de programación que más se ha utilizado en el pasado. 
